@@ -29,11 +29,13 @@ def main():
     print("========================================")
 
     steps = [
+        "git_evidence.py",
         "autoops_demo.py",
         "reproducibility.py",
         "repair_demo.py",
         "autoops_demo.py",
-        "reproducibility.py"
+        "reproducibility.py",
+        "git_evidence.py"
     ]
 
     for step in steps:
@@ -46,6 +48,7 @@ def main():
     print("\n========================================")
     print("       AUTOOPS WORKFLOW COMPLETED")
     print("========================================")
+
     print("Check the outputs folder for reports.")
 
 
