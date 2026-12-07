@@ -30,12 +30,13 @@ def main():
 
     steps = [
         "git_evidence.py",
-        "autoops_demo.py",
-        "reproducibility.py",
-        "repair_demo.py",
-        "autoops_demo.py",
-        "reproducibility.py",
-        "git_evidence.py"
+    "git_compare.py",
+    "autoops_demo.py",
+    "reproducibility.py",
+    "repair_demo.py",
+    "autoops_demo.py",
+    "reproducibility.py",
+    "git_evidence.py"
     ]
 
     for step in steps:
